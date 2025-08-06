@@ -1,0 +1,436 @@
+2025-07-29 12:51:15,091 - INFO - Tarea auxiliar iniciada
+2025-07-29 12:51:17,101 - INFO - Tarea auxiliar finalizada
+2025-07-29 12:54:16,069 - INFO - Tarea auxiliar iniciada
+2025-07-29 12:54:18,086 - INFO - Tarea auxiliar finalizada
+2025-07-29 12:57:16,087 - INFO - Tarea auxiliar iniciada
+2025-07-29 12:57:18,102 - INFO - Tarea auxiliar finalizada
+2025-07-29 12:58:14,403 - INFO - Tarea principal iniciada
+2025-07-29 12:58:19,419 - INFO - Tarea principal finalizada
+2025-07-30 09:24:56,891 - INFO - Tarea principal iniciada
+2025-07-30 09:24:56,894 - INFO - Tarea auxiliar iniciada
+2025-07-30 09:24:58,904 - INFO - Tarea auxiliar finalizada
+2025-07-30 09:25:01,904 - INFO - Tarea principal finalizada
+2025-07-30 09:25:57,385 - INFO - Tarea principal iniciada
+2025-07-30 09:25:57,386 - INFO - Tarea auxiliar iniciada
+2025-07-30 09:25:59,394 - INFO - Tarea auxiliar finalizada
+2025-07-30 09:26:02,389 - INFO - Tarea principal finalizada
+2025-07-30 09:26:57,914 - INFO - Tarea principal iniciada
+2025-07-30 09:26:57,915 - INFO - Tarea auxiliar iniciada
+2025-07-30 09:26:59,917 - INFO - Tarea auxiliar finalizada
+2025-07-30 09:27:02,930 - INFO - Tarea principal finalizada
+2025-07-30 11:54:28,649 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 11:54:28,651 - INFO - Tarea auxiliar iniciada
+2025-07-30 11:54:30,660 - INFO - Tarea auxiliar finalizada
+2025-07-30 11:54:33,771 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 6, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 11:54:33,773 - INFO - Tarea principal finalizada
+2025-07-30 11:55:29,014 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 11:55:29,015 - INFO - Tarea auxiliar iniciada
+2025-07-30 11:55:31,029 - INFO - Tarea auxiliar finalizada
+2025-07-30 11:55:34,107 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 6, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 11:55:34,108 - INFO - Tarea principal finalizada
+2025-07-30 11:56:29,346 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 11:56:29,346 - INFO - Tarea auxiliar iniciada
+2025-07-30 11:56:31,361 - INFO - Tarea auxiliar finalizada
+2025-07-30 11:56:34,429 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 6, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 11:56:34,429 - INFO - Tarea principal finalizada
+2025-07-30 11:59:55,150 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:00:00,237 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 6, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:00:00,237 - INFO - Tarea principal finalizada
+2025-07-30 12:00:55,506 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:01:00,586 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 6, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:01:00,586 - INFO - Tarea principal finalizada
+2025-07-30 12:21:22,816 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:21:27,910 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:21:27,913 - INFO - Tarea principal finalizada
+2025-07-30 12:28:39,600 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:28:44,696 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:28:44,696 - INFO - Tarea principal finalizada
+2025-07-30 12:29:39,878 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:29:44,958 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:29:44,958 - INFO - Tarea principal finalizada
+2025-07-30 12:30:40,114 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:30:45,203 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:30:45,204 - INFO - Tarea principal finalizada
+2025-07-30 12:31:40,350 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:31:45,438 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:31:45,438 - INFO - Tarea principal finalizada
+2025-07-30 12:32:40,616 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:32:45,703 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:32:45,704 - INFO - Tarea principal finalizada
+2025-07-30 12:33:40,849 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:33:45,933 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:33:45,933 - INFO - Tarea principal finalizada
+2025-07-30 12:34:41,099 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:34:46,187 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:34:46,187 - INFO - Tarea principal finalizada
+2025-07-30 12:35:41,382 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:35:46,469 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:35:46,469 - INFO - Tarea principal finalizada
+2025-07-30 12:36:41,633 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:36:46,734 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:36:46,735 - INFO - Tarea principal finalizada
+2025-07-30 12:37:41,848 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:37:46,939 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:37:46,940 - INFO - Tarea principal finalizada
+2025-07-30 12:38:42,214 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:38:47,302 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:38:47,303 - INFO - Tarea principal finalizada
+2025-07-30 12:39:42,531 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:39:47,613 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:39:47,614 - INFO - Tarea principal finalizada
+2025-07-30 12:40:42,915 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:40:47,997 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:40:47,997 - INFO - Tarea principal finalizada
+2025-07-30 12:41:43,280 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:41:48,362 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:41:48,362 - INFO - Tarea principal finalizada
+2025-07-30 12:42:43,659 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:42:48,754 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 7, in <module>
+    logging.basicConfig(
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 2040, in basicConfig
+    h = FileHandler(filename, mode,
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1169, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "C:\Users\ingle\miniconda3\envs\noaaG19_01w\lib\logging\__init__.py", line 1201, in _open
+    return open_func(self.baseFilename, self.mode,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ingle\\Documents\\Sublime_Text_mis_codigos\\PWA\\Ti\\logs\\d_ABI_L2_MCMIPF.log'
+
+2025-07-30 12:42:48,755 - INFO - Tarea principal finalizada
+2025-07-30 12:49:07,796 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:49:12,906 - ERROR - \u274c Error al ejecutar el script detection_ABI_L2_MCMIPF:
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "C:\Users\ingle\Documents\Sublime_Text_mis_codigos\PWA\Ti\M1\ABI_L2_MCMIPF\detection_ABI_L2_MCMIPF.py", line 14, in <module>
+    filename=log_path,
+NameError: name 'log_path' is not defined
+
+2025-07-30 12:49:12,908 - INFO - Tarea principal finalizada
+2025-07-30 12:51:37,799 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:51:42,910 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250730_1851.nc", "timestamp_utc": "2025-07-30T18:51:42.903264"}
+
+2025-07-30 12:51:42,911 - INFO - Tarea principal finalizada
+2025-07-30 12:52:38,295 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:52:43,375 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250730_1852.nc", "timestamp_utc": "2025-07-30T18:52:43.368114"}
+
+2025-07-30 12:52:43,375 - INFO - Tarea principal finalizada
+2025-07-30 12:53:38,858 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:53:43,937 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250730_1853.nc", "timestamp_utc": "2025-07-30T18:53:43.931052"}
+
+2025-07-30 12:53:43,937 - INFO - Tarea principal finalizada
+2025-07-30 12:54:39,115 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:54:44,214 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250730_1854.nc", "timestamp_utc": "2025-07-30T18:54:44.207284"}
+
+2025-07-30 12:54:44,215 - INFO - Tarea principal finalizada
+2025-07-30 12:55:39,431 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:55:44,515 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250730_1855.nc", "timestamp_utc": "2025-07-30T18:55:44.508022"}
+
+2025-07-30 12:55:44,515 - INFO - Tarea principal finalizada
+2025-07-30 12:57:52,132 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:57:57,214 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250730_1857.nc", "timestamp_utc": "2025-07-30T18:57:57.208157"}
+
+2025-07-30 12:57:57,215 - INFO - Tarea principal finalizada
+2025-07-30 12:59:20,418 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 12:59:25,521 - ERROR - \u274c Error inesperado: Expecting value: line 1 column 1 (char 0)
+2025-07-30 12:59:25,522 - INFO - Tarea principal finalizada
+2025-07-30 13:02:55,197 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 13:03:00,296 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250730_1903.nc", "timestamp_utc": "2025-07-30T19:03:00.287414"}
+
+2025-07-30 13:03:00,296 - INFO - Tarea principal finalizada
+2025-07-30 13:03:55,532 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 13:04:00,617 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250730_1904.nc", "timestamp_utc": "2025-07-30T19:04:00.607588"}
+
+2025-07-30 13:04:00,617 - INFO - Tarea principal finalizada
+2025-07-30 13:04:55,847 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-30 13:05:00,938 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250730_1905.nc", "timestamp_utc": "2025-07-30T19:05:00.931243"}
+
+2025-07-30 13:05:00,938 - INFO - Tarea principal finalizada
+2025-07-31 10:52:39,751 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-31 10:52:44,847 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250731_1652.nc", "timestamp_utc": "2025-07-31T16:52:44.839077"}
+
+2025-07-31 10:52:44,848 - INFO - Tarea principal finalizada
+2025-07-31 10:55:01,725 - INFO - deteccion ABI L2 MCMIPF iniciada
+2025-07-31 10:55:05,803 - INFO - \u2714\ufe0f Script ejecutado exitosamente:
+{"nombre": "archivo_20250731_1655.nc", "timestamp_utc": "2025-07-31T16:55:05.796200"}
+
+2025-07-31 10:55:05,803 - INFO - Tarea principal finalizada
+2025-07-31 10:55:11,728 - INFO - Tarea auxiliar iniciada
+2025-07-31 10:55:13,730 - INFO - Tarea auxiliar finalizada

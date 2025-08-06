@@ -1,0 +1,21 @@
+# === ACCESO A DATOS SATELITALES EN AWS ===
+s3fs==2023.6.0        # Acceso a S3 como sistema de archivos (usado con GOES)
+fsspec==2023.6.0      # Abstracción de sistemas de archivos (necesario para s3fs)
+
+# === LECTURA Y MANEJO DE ARCHIVOS .NC ===
+xarray==2023.6.0      # Lectura y análisis de archivos NetCDF multidimensionales
+netCDF4==1.6.2        # Backend adicional para trabajar con NetCDF
+
+# === CÁLCULOS Y VISUALIZACIÓN ===
+numpy==1.24.3         # Cálculo numérico
+matplotlib==3.7.1     # Visualización de datos (para mapas, etc.)
+cartopy==0.21.1       # Mapas geográficos (útil para overlay de imágenes GOES)
+
+# === DESCARGA CON BARRA DE PROGRESO ===
+tqdm==4.65.0          # Barra de progreso en loops, especialmente útil para descargas
+
+# === AUTOMATIZACIÓN DE TAREAS PROGRAMADAS ===
+schedule==1.2.1       # Ejecutar funciones en intervalos definidos (cada X minutos)
+
+# === MULTITAREA / PARALELISMO (INCLUIDO EN PYTHON) ===
+# threading y asyncio vienen con Python estándar (no necesitan instalarse)
